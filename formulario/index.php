@@ -12,7 +12,7 @@
     <h1>Formulário de Cadastro</h1>
     <p>Preencha todos os campos abaixo para se cadastrar.</p>
         <form id="cadastro" action="processa_formulario_1.php" method="post">
-
+ 
             <!-- Campo de nome -->
             <label for="nome">Nome completo:</label>
             <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
